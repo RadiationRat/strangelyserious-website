@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://gc.zgo.at; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://strangelyserious.goatcounter.com; connect-src https://strangelyserious.goatcounter.com; form-action 'none'; base-uri 'none'; object-src 'none'; frame-src 'none'">
+<title>Privacy | Strangely Serious</title>
+<link rel="canonical" href="https://strangelyserious.com/privacy.html">
+<meta name="description" content="How Strangely Serious collects, uses and looks after your information.">
+<meta name="theme-color" content="#0a0a0c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230a0a0c'/%3E%3Crect x='14' y='14' width='36' height='36' rx='9' fill='none' stroke='%237c8cff' stroke-width='5'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%23ffffff'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#0a0a0c; --bg2:#111115; --line:rgba(255,255,255,.08); --line2:rgba(255,255,255,.14);
+    --text:#f4f4f6; --muted:#9a9aa6; --dim:#6b6b76; --accent:#7c8cff;
+    --font:Inter,"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 var(--font);-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+
+  header{position:sticky;top:0;z-index:20;background:rgba(10,10,12,.72);backdrop-filter:saturate(160%) blur(14px);-webkit-backdrop-filter:saturate(160%) blur(14px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:600;letter-spacing:-.01em}
+  .mark{width:22px;height:22px;border-radius:6px;border:2.5px solid var(--accent);display:grid;place-items:center}
+  .mark:after{content:"";width:6px;height:6px;border-radius:50%;background:#fff}
+  .nav nav{display:flex;align-items:center;gap:28px;font-size:14px;color:var(--muted)}
+  .nav nav a:hover{color:var(--text)}
+  .btn{display:inline-flex;align-items:center;height:34px;padding:0 14px;border-radius:999px;font-size:14px;font-weight:600;background:var(--text);color:#0a0a0c;transition:.15s}
+  .btn:hover{background:#d9d9e0}
+
+  .policy{max-width:720px;padding-top:80px;padding-bottom:96px}
+  .kicker{font-size:13px;font-weight:600;color:var(--accent);letter-spacing:.02em;margin-bottom:12px}
+  h1{font-size:clamp(34px,5vw,48px);line-height:1.08;letter-spacing:-.035em;font-weight:700;margin:0 0 10px}
+  .updated{color:var(--dim);font-size:14px;margin:0 0 28px}
+  .intro{color:var(--muted);font-size:17px;margin:0 0 8px}
+  h2{font-size:21px;letter-spacing:-.02em;margin:40px 0 10px;padding-top:28px;border-top:1px solid var(--line)}
+  .policy p,.policy li{color:var(--muted)}
+  .policy p{margin:0 0 14px}
+  .policy ul{margin:0 0 14px;padding-left:20px;display:grid;gap:10px}
+  .policy li::marker{color:var(--accent)}
+  .policy strong{color:var(--text);font-weight:600}
+  .policy p a,.policy li a{color:var(--text);border-bottom:1px solid var(--accent)}
+  .back{display:inline-block;margin-top:24px;font-size:14px;color:var(--muted);border-bottom:1px solid var(--line2)}
+  .back:hover{color:var(--text)}
+
+  footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--dim);font-size:13px}
+  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+  footer a{color:var(--muted);border-bottom:1px solid var(--line2)}
+  footer a:hover{color:var(--text)}
+
+  @media (max-width:900px){
+    .nav nav a:not(.btn){display:none}
+    .policy{padding-top:56px;padding-bottom:72px}
+  }
+  @media (max-width:480px){
+    .wrap{padding-left:16px;padding-right:16px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="/"><span class="mark"></span>Strangely Serious</a>
+    <nav>
+      <a href="/#services">Services</a>
+      <a href="/#process">Process</a>
+      <a href="/#work">Work</a>
+      <a class="btn" href="/#contact">Get a quote</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap policy">
+  <div class="kicker">Privacy</div>
+  <h1>How we look after your information</h1>
+  <p class="updated">Last updated 9 November 2026</p>
+  <p class="intro">Strangely Serious is a sole trader business in Australia (ABN 19 727 449 031). This page explains what information we collect, why we collect it, and what we do with it.</p>
+
+  <h2>What we collect</h2>
+  <ul>
+    <li><strong>When you use the quote form or email us:</strong> your name, your email address, and anything you choose to tell us about your project.</li>
+    <li><strong>When you become a customer:</strong> what we need to do the work and send invoices, such as your name, business name and payment records.</li>
+    <li><strong>Anything else you choose to send:</strong> you only need to give us your name, email and what you'd like built. Please don't send passwords, logins, or private details about other people (such as your own customers) through the form or by email. If we need access to something to do the work, we'll talk with you about a safe way to share it. If you send something we don't need, we'll delete it.</li>
+    <li><strong>When you visit the site:</strong> we count visits with a simple visitor counter (GoatCounter). It doesn't use cookies and isn't used to work out who you are. It tells us things like which pages were looked at and which site sent you. Our website host (GitHub) also keeps its own private technical logs, such as IP addresses, for security. We can't see these logs, and they're never published.</li>
+  </ul>
+  <p>If you're under 18, please check with a parent or guardian before sending us a request.</p>
+
+  <h2>How we use it</h2>
+  <p>Only to reply to you, give you a quote, do the work, send invoices, and keep the business records the law asks us to keep. We don't send marketing emails unless you've asked for them. We never sell, rent or trade your details.</p>
+
+  <h2>Who else sees it</h2>
+  <p>We use a few trusted services to run the business, such as our form provider (Web3Forms), our email provider and our website host. Some of them are based overseas, including in the United States, so your information may be stored outside Australia. Messages sent through the form go through automatic spam checks. We don't share your details with anyone else unless the law requires it.</p>
+
+  <h2>How long we keep it</h2>
+  <p>We delete old quote requests once we no longer need them. Customer and invoice records are kept for as long as tax law requires (usually 5 years), then deleted.</p>
+
+  <h2>Your choices</h2>
+  <p>You can ask to see the information we hold about you, fix it, or have it deleted. Just email <a href="mailto:enquiries@strangelyserious.com">enquiries@strangelyserious.com</a> and we'll sort it out. The only things we can't delete are records we have to keep for tax.</p>
+
+  <h2>Questions or complaints</h2>
+  <p>Email <a href="mailto:enquiries@strangelyserious.com">enquiries@strangelyserious.com</a> and we'll get back to you within two business days. If you're not happy with our answer, you can contact the privacy regulator where you live.</p>
+  <p>If we change this page, we'll update the date at the top.</p>
+
+  <a class="back" href="/">Back to Strangely Serious</a>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Strangely Serious · ABN 19 727 449 031</span>
+    <span>Sole trader · Australia · <a href="privacy.html">Privacy</a></span>
+  </div>
+</footer>
+
+<script data-goatcounter="https://strangelyserious.goatcounter.com/count" async src="https://gc.zgo.at/count.v4.js" crossorigin="anonymous" integrity="sha384-nRw6qfbWyJha9LhsOtSb2YJDyZdKvvCFh0fJYlkquSFjUxp9FVNugbfy8q1jdxI+"></script>
+</body>
+</html>
