@@ -50,14 +50,13 @@
   .hero:before{content:"";position:absolute;left:50%;top:-180px;width:900px;height:520px;transform:translateX(-50%);
     background:radial-gradient(50% 50% at 50% 50%,rgba(124,140,255,.22),transparent 70%);pointer-events:none}
   .hero > .grid{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none;perspective:520px;perspective-origin:50% 0;
-    -webkit-mask-image:linear-gradient(to bottom,transparent 28%,#000 62%,#000 82%,transparent 100%),linear-gradient(to right,transparent,#000 22%,#000 78%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(to bottom,transparent 28%,#000 62%,#000 82%,transparent 100%),linear-gradient(to right,transparent,#000 22%,#000 78%,transparent);mask-composite:intersect}
-  .grid:before{content:"";position:absolute;left:-100%;right:-100%;bottom:-56px;height:1400px;transform-origin:50% 100%;
-    background-image:linear-gradient(rgba(255,255,255,.11) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.11) 1px,transparent 1px);
-    background-size:56px 56px;background-position:center bottom;will-change:transform;transform:rotateX(68deg);animation:grid-drift 4s linear infinite}
-  @keyframes grid-drift{from{transform:rotateX(68deg) translate3d(0,0,0)}to{transform:rotateX(68deg) translate3d(0,56px,0)}}
+    -webkit-mask-image:linear-gradient(to bottom,transparent 32%,#000 68%,#000 82%,transparent 100%),linear-gradient(to right,transparent,#000 22%,#000 78%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(to bottom,transparent 32%,#000 68%,#000 82%,transparent 100%),linear-gradient(to right,transparent,#000 22%,#000 78%,transparent);mask-composite:intersect}
+  .grid:before{content:"";position:absolute;left:-100%;right:-100%;bottom:-100px;height:1400px;transform-origin:50% 100%;
+    background-image:repeating-linear-gradient(45deg,transparent 0,rgba(255,255,255,.085) 1px,rgba(255,255,255,.085) 2.5px,transparent 3.5px,transparent 64px),repeating-linear-gradient(-45deg,transparent 0,rgba(255,255,255,.085) 1px,rgba(255,255,255,.085) 2.5px,transparent 3.5px,transparent 64px);
+    will-change:transform;transform:rotateX(68deg);animation:grid-drift 5s linear infinite}
+  @keyframes grid-drift{from{transform:rotateX(68deg) translate3d(0,0,0)}to{transform:rotateX(68deg) translate3d(0,90.51px,0)}}
   @media (prefers-reduced-motion:reduce){.grid:before{animation:none}}
   .hero > *{position:relative;z-index:1}
-  .pill{display:inline-flex;align-items:center;padding:6px 14px;border:1px solid var(--line2);border-radius:999px;font-size:13px;color:var(--muted);background:rgba(255,255,255,.03)}
   h1{font-size:clamp(44px,7.2vw,80px);line-height:1.02;letter-spacing:-.045em;font-weight:700;margin:24px auto 22px;max-width:14ch}
   h1 span{background:linear-gradient(180deg,#fff 20%,#a3a3ad);-webkit-background-clip:text;background-clip:text;color:transparent}
   .hero p{font-size:clamp(17px,2vw,19px);color:var(--muted);max-width:56ch;margin:0 auto 36px}
@@ -191,7 +190,6 @@
 <main>
   <div class="wrap hero">
     <div class="grid" aria-hidden="true"></div>
-    <span class="pill">Taking new projects</span>
     <h1><span>Strange ideas. Serious work.</span></h1>
     <p>A small software studio in Australia. We help small businesses with websites and automation, and help gamers bring their mod ideas to life.</p>
     <div class="ctas">
